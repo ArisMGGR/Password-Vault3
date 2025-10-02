@@ -519,3 +519,4 @@ C:\Users\arist\source\repos\Vault\Vault\obj\Debug\net9.0-windows10.0.19041.0\win
 C:\Users\arist\source\repos\Vault\Vault\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt
 C:\Users\arist\source\repos\Vault\Vault\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt.intermediate
 C:\Users\arist\source\repos\Vault\Vault\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\MultipleQualifiersPerDimensionFound.txt
+C:\Users\arist\source\repos\Vault\Vault\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\Vault.sourcelink.json

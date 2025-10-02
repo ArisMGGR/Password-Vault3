@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vault.AddNewItemsForm"
+             Title="AddNewItemsForm"
+             NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <Grid
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            Padding="30">
+
+            <VerticalStackLayout 
+                Spacing="20"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                WidthRequest="300">
+
+                <!-- App Title -->
+                <Label 
+                    Text="ADD ITEM"
+                    FontSize="25"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"/>
+
+                <!-- Service Entry -->
+                <Entry 
+                    x:Name="ServiceEntry"
+                    Placeholder="Site"
+                    HorizontalOptions="FillAndExpand"
+                    ClearButtonVisibility="WhileEditing"
+                    Keyboard="Text"/>
+
+                <!-- Username Entry -->
+                <Entry 
+                    x:Name="UsernameEntry"
+                    Placeholder="Username"
+                    HorizontalOptions="FillAndExpand"
+                    ClearButtonVisibility="WhileEditing"
+                    Keyboard="Text"/>
+
+                <!-- Mail Entry -->
+                <Entry 
+                    x:Name="MailEntry"
+                    Placeholder="Mail"
+                    HorizontalOptions="FillAndExpand"
+                    ClearButtonVisibility="WhileEditing"
+                    Keyboard="Text"/>
+
+                <!-- Password Entry -->
+                <Entry 
+                    x:Name="PasswordEntry"
+                    Placeholder="Password"
+                    IsPassword="True"
+                    HorizontalOptions="FillAndExpand"
+                    ClearButtonVisibility="WhileEditing"
+                    Keyboard="Text"/>
+
+                <!-- Notes Entry -->
+                <Entry 
+                    x:Name="NotesEntry"
+                    Placeholder="Notes"
+                    HorizontalOptions="FillAndExpand"
+                    ClearButtonVisibility="WhileEditing"
+                    Keyboard="Text"/>
+
+                <!-- Add Item Button -->
+                <Button 
+                    Text="Add Item"
+                    BackgroundColor="#FF4500"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HorizontalOptions="FillAndExpand"
+                    Clicked="OnButtonClicked"/>
+
+            </VerticalStackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>

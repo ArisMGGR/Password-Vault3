@@ -1,0 +1,79 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Vault
+build_property.ProjectDir = C:\Users\arist\source\repos\Vault\Vault\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/arist/source/repos/Vault/Vault/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/f_Forms/AddNewItemsForm.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.f_Forms.AddNewItemsForm.xaml
+build_metadata.AdditionalFiles.TargetPath = f_Forms\AddNewItemsForm.xaml
+build_metadata.AdditionalFiles.RelativePath = f_Forms\AddNewItemsForm.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/f_Forms/CentralForm.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.f_Forms.CentralForm.xaml
+build_metadata.AdditionalFiles.TargetPath = f_Forms\CentralForm.xaml
+build_metadata.AdditionalFiles.RelativePath = f_Forms\CentralForm.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/f_Forms/LoginForm.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.f_Forms.LoginForm.xaml
+build_metadata.AdditionalFiles.TargetPath = f_Forms\LoginForm.xaml
+build_metadata.AdditionalFiles.RelativePath = f_Forms\LoginForm.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/f_Forms/SeeAllVaultItemsForm.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.f_Forms.SeeAllVaultItemsForm.xaml
+build_metadata.AdditionalFiles.TargetPath = f_Forms\SeeAllVaultItemsForm.xaml
+build_metadata.AdditionalFiles.RelativePath = f_Forms\SeeAllVaultItemsForm.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/f_Forms/SettingsForm.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.f_Forms.SettingsForm.xaml
+build_metadata.AdditionalFiles.TargetPath = f_Forms\SettingsForm.xaml
+build_metadata.AdditionalFiles.RelativePath = f_Forms\SettingsForm.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/f_Forms/ViewItemForm.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.f_Forms.ViewItemForm.xaml
+build_metadata.AdditionalFiles.TargetPath = f_Forms\ViewItemForm.xaml
+build_metadata.AdditionalFiles.RelativePath = f_Forms\ViewItemForm.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/arist/source/repos/Vault/Vault/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Vault.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml

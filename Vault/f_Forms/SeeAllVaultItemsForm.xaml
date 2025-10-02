@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vault.Forms.SeeAllVaultItemsForm"
+             Title="SeeAllVaultItemsForm"
+             NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.Content>
+        <Grid Padding="30" 
+              RowDefinitions="Auto, Auto,*" 
+              ColumnDefinitions="3*, 4*, 3*" 
+              RowSpacing="20">
+
+            <!-- Title -->
+            <Label Text="Your Vault Items"
+                   FontSize="28"
+                   Grid.Row="0" Grid.Column="1"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center"/>
+
+            <!-- Search Bar -->
+            <Grid Grid.Row="1" Grid.Column="1" ColumnDefinitions="*, Auto" ColumnSpacing="10">
+
+
+                <SearchBar x:Name="ServiceSearchBar"
+                   TextColor="White" 
+                   Placeholder="Search by Service..."
+                   PlaceholderColor="White"
+                   TextChanged="OnSearchBarTextChanged"
+                   CancelButtonColor="Black"
+                   BackgroundColor="#FF8C00"
+                   Grid.Column="0"/>
+
+                <!-- Result Count Label -->
+                <Label x:Name="ResultCountLabel"
+                   Text="0"
+                   TextColor="White"
+                   VerticalTextAlignment="Center"
+                   FontAttributes="Bold"
+                   Grid.Column="1"/>    
+
+            </Grid>
+
+
+            <!-- CollectionView -->
+            <CollectionView x:Name="VaultItemsCollection"
+                            ItemsSource="{Binding VaultItems}"
+                            Grid.Row="3"
+                            Grid.Column="1"
+                            VerticalOptions="FillAndExpand">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Button Text="{Binding Service}"
+                                BackgroundColor="#FFD700" 
+                                TextColor="Black"
+                                CornerRadius="8"
+                                Margin="0,5"
+                                HorizontalOptions="FillAndExpand"
+                                Clicked="OnVaultItemButtonClicked"/>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

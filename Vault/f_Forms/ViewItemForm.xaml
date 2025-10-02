@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vault.ViewItemForm"
+             Title="ViewItemForm"
+             NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.Content>
+        <ScrollView>
+            <Grid Padding="30" 
+                  RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto"  
+                  ColumnDefinitions="Auto, *"
+                  RowSpacing="15"
+                  ColumnSpacing="10">
+
+                <!-- Service -->
+                <Label Text="Service:" FontAttributes="Bold" Grid.Row="0" Grid.Column="0" VerticalOptions="Center"/>
+                <Entry x:Name="ServiceEntry" Grid.Row="0" Grid.Column="1"/>
+
+                <!-- Username -->
+                <Label Text="Username:" FontAttributes="Bold" Grid.Row="1" Grid.Column="0" VerticalOptions="Center"/>
+                <Entry x:Name="UsernameEntry" Grid.Row="1" Grid.Column="1"/>
+
+                <!-- Mail -->
+                <Label Text="Mail:" FontAttributes="Bold" Grid.Row="2" Grid.Column="0" VerticalOptions="Center"/>
+                <Entry x:Name="MailEntry" Grid.Row="2" Grid.Column="1"/>
+
+                <!-- Password -->
+                <Label Text="Password:" FontAttributes="Bold" Grid.Row="3" Grid.Column="0" VerticalOptions="Center"/>
+                <Entry x:Name="PasswordEntry" Grid.Row="3" Grid.Column="1"/>
+
+                <!-- Notes -->
+                <Label Text="Notes:" FontAttributes="Bold" Grid.Row="4" Grid.Column="0" VerticalOptions="Center"/>
+                <Entry x:Name="NotesEntry" Grid.Row="4" Grid.Column="1"/>
+
+                <!-- Button in its own inner grid -->
+                <Grid Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="0.3*" />
+                        
+                        <ColumnDefinition Width="0.4*" />
+                       
+                        <ColumnDefinition Width="0.3*" />
+                       
+                    </Grid.ColumnDefinitions>
+
+                    <Button Text="Update"
+                            Grid.Column="1"
+                            BackgroundColor="Red"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="8"
+                            Clicked="OnUpdateClick"
+                            HorizontalOptions="FillAndExpand"/>
+                </Grid>
+
+            </Grid>
+        </ScrollView>
+    </ContentPage.Content>
+
+</ContentPage>

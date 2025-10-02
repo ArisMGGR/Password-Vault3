@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vault.CentralForm"
+             Title="CentralForm"
+             NavigationPage.HasNavigationBar="False">
+
+
+    <ContentPage.Content>
+        <Grid Padding="30" RowDefinitions="Auto, Auto, Auto, Auto,Auto,Auto, Auto" ColumnDefinitions="*, 4*, *" RowSpacing="20">
+
+            
+
+            
+            <Button 
+        Text="Add New Passwords"
+        Grid.Row="4"
+        Grid.Column="1"
+        BackgroundColor="#FF0000"
+        TextColor="White"
+        CornerRadius="8"
+        Clicked="OnNewItemClicked"/>
+
+            <Button 
+        Text="My Passwords"
+        Grid.Row="5"
+        Grid.Column="1"
+        BackgroundColor="#FF0000"
+        TextColor="White"
+        CornerRadius="8"
+        Clicked="OnMyPwClicked"/>
+
+            <Button 
+        Text="Settings"
+        Grid.Row="6"
+        Grid.Column="1"
+        BackgroundColor="#FF0000"
+        TextColor="White"
+        CornerRadius="8"
+        Clicked="OnSettingsClicked"/> 
+
+
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

@@ -22,13 +22,15 @@
         Clicked="OnNewItemClicked"/>
 
             <Button 
+        x:Name="MyPwButton"
         Text="My Passwords"
         Grid.Row="5"
         Grid.Column="1"
         BackgroundColor="#FF0000"
         TextColor="White"
         CornerRadius="8"
-        Clicked="OnMyPwClicked"/>
+        Clicked="OnMyPwClicked"
+        IsVisible="False"/>
 
             <Button 
         Text="Settings"

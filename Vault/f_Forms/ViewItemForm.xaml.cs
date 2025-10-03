@@ -9,6 +9,7 @@ namespace Vault;
 public partial class ViewItemForm : ContentPage
 {
     DB_UploadData db_upload = new DB_UploadData();
+    ConnectDB connDB = new ConnectDB();
     private VaultItem G_Item;
     private string G_masterKey;
 
@@ -31,6 +32,8 @@ public partial class ViewItemForm : ContentPage
             item.KdfIterations
         );
     }
+
+
     private void set_elements()
     {
         // Display plain text metadata
@@ -40,12 +43,9 @@ public partial class ViewItemForm : ContentPage
         NotesEntry.Text = G_Item.Notes ?? "";
     }
 
-    private string DecryptPassword(
-        string encryptedPasswordBase64,
-        string saltBase64,
-        string ivBase64,
-        string masterKey,
-        int iterations)
+
+
+    private string DecryptPassword(string encryptedPasswordBase64,string saltBase64,string ivBase64,string masterKey,int iterations)
     {
         try
         {
@@ -92,7 +92,13 @@ public partial class ViewItemForm : ContentPage
     }
 
 
-    
+    public async void OnDeleteClick(object sender, EventArgs e)
+    {
+        await db_upload.DeleteVaultItemAsync(this, G_Item.Service, G_Item.Id);
+    }
 
-    
+
+
+
+
 }

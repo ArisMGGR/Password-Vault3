@@ -91,6 +91,35 @@ namespace Vault.DB_General
                     return (result != null) ? Convert.ToInt32(result) : 0;
                 }
             }
+        
+
+        //Vault -> COUNT(*)
+        public int GetTotalPasswordsCount()
+        {
+            string dbPath = connDB.get_db_path();
+            using var connection = new SqliteConnection($"Data Source={dbPath}");
+            connection.Open();
+
+            // Check if the Users table exists
+            string checkTableQuery = "SELECT name FROM sqlite_master WHERE type='table' AND name='Vault';";
+            using (var checkCmd = new SqliteCommand(checkTableQuery, connection))
+            {
+                var tableName = checkCmd.ExecuteScalar();
+                if (tableName == null)
+                {
+                    // Table does not exist → no users
+                    return 0;
+                }
+            }
+
+            // If table exists, count rows
+            string query = "SELECT COUNT(*) FROM Users;";
+            using (var cmd = new SqliteCommand(query, connection))
+            {
+                object result = cmd.ExecuteScalar();
+                return (result != null) ? Convert.ToInt32(result) : 0;
+            }
         }
+    }
 
 }

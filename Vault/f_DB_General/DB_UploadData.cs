@@ -4,6 +4,8 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Diagnostics;
+
 
 namespace Vault.DB_General
 {
@@ -198,6 +200,44 @@ namespace Vault.DB_General
             {
                 System.Diagnostics.Debug.WriteLine($"Error updating vault item: {ex}");
                 throw;
+            }
+        }
+    
+    
+        public async Task DeleteVaultItemAsync(Page page,string service,int id)
+        {
+            bool confirm = await page.DisplayAlert("Confirm Delete",
+                                          $"Are you sure you want to delete {service}?",
+                                          "Yes", "No");
+            if (!confirm) return;
+
+            try
+            {
+                string dbPath = connDB.get_db_path();
+                var connectionString = $"Data Source={dbPath}";
+                using var connection = new SqliteConnection(connectionString);
+                await connection.OpenAsync();
+
+                string deleteQuery = "DELETE FROM Vault WHERE Id = @Id";
+                using var cmd = new SqliteCommand(deleteQuery, connection);
+                cmd.Parameters.AddWithValue("@Id", id);
+
+                int rowsAffected = await cmd.ExecuteNonQueryAsync();
+
+                if (rowsAffected > 0)
+                {
+                    await page.DisplayAlert("Success", "Item deleted.", "OK");
+                    await page.Navigation.PopAsync(); // go back to previous page
+                }
+                else
+                {
+                    await page.DisplayAlert("Error", "Failed to delete item.", "OK");
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"Delete failed: {ex}");
+                await page.DisplayAlert("Error", "An error occurred while deleting.", "OK");
             }
         }
     }

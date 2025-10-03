@@ -45,6 +45,7 @@ public partial class SeeAllVaultItemsForm : ContentPage
         }
     }
 
+
     private void OnSearchBarTextChanged(object sender, TextChangedEventArgs e)
     {
         string filter = e.NewTextValue?.Trim().ToLower() ?? "";

@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\arist\\source\\repos\\Vault\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9167D8-ADF9-463B-B6BD-F2E3F95A8AEB}|Vault\\Vault.csproj|c:\\users\\arist\\source\\repos\\vault\\vault\\f_forms\\viewitemform.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{EA9167D8-ADF9-463B-B6BD-F2E3F95A8AEB}|Vault\\Vault.csproj|solutionrelative:vault\\f_forms\\viewitemform.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9167D8-ADF9-463B-B6BD-F2E3F95A8AEB}|Vault\\Vault.csproj|c:\\users\\arist\\source\\repos\\vault\\vault\\f_db_general\\db_uploaddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9167D8-ADF9-463B-B6BD-F2E3F95A8AEB}|Vault\\Vault.csproj|solutionrelative:vault\\f_db_general\\db_uploaddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA9167D8-ADF9-463B-B6BD-F2E3F95A8AEB}|Vault\\Vault.csproj|c:\\users\\arist\\source\\repos\\vault\\vault\\f_items\\vaultitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA9167D8-ADF9-463B-B6BD-F2E3F95A8AEB}|Vault\\Vault.csproj|solutionrelative:vault\\f_items\\vaultitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +39,45 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VaultItem.cs",
+              "DocumentMoniker": "C:\\Users\\arist\\source\\repos\\Vault\\Vault\\f_Items\\VaultItem.cs",
+              "RelativeDocumentMoniker": "Vault\\f_Items\\VaultItem.cs",
+              "ToolTip": "C:\\Users\\arist\\source\\repos\\Vault\\Vault\\f_Items\\VaultItem.cs",
+              "RelativeToolTip": "Vault\\f_Items\\VaultItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:52:02.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DB_UploadData.cs",
+              "DocumentMoniker": "C:\\Users\\arist\\source\\repos\\Vault\\Vault\\f_DB_General\\DB_UploadData.cs",
+              "RelativeDocumentMoniker": "Vault\\f_DB_General\\DB_UploadData.cs",
+              "ToolTip": "C:\\Users\\arist\\source\\repos\\Vault\\Vault\\f_DB_General\\DB_UploadData.cs",
+              "RelativeToolTip": "Vault\\f_DB_General\\DB_UploadData.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAA7wN4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:45:30.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewItemForm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\arist\\source\\repos\\Vault\\Vault\\f_Forms\\ViewItemForm.xaml.cs",
+              "RelativeDocumentMoniker": "Vault\\f_Forms\\ViewItemForm.xaml.cs",
+              "ToolTip": "C:\\Users\\arist\\source\\repos\\Vault\\Vault\\f_Forms\\ViewItemForm.xaml.cs",
+              "RelativeToolTip": "Vault\\f_Forms\\ViewItemForm.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAtwGEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:11:19.06Z",
+              "EditorCaption": ""
             }
           ]
         }
